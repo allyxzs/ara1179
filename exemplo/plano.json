@@ -1,0 +1,60 @@
+{
+  "supports": [
+    {
+      "name": "Noise-cancelling headphones",
+      "domain": "sensory",
+      "cost": 1,
+      "restore": 4,
+      "times_per_week": 5,
+      "helpfulness": 5
+    },
+    {
+      "name": "Visual morning routine",
+      "domain": "routine",
+      "cost": 2,
+      "restore": 3,
+      "times_per_week": 7,
+      "helpfulness": 4
+    },
+    {
+      "name": "Written instructions at work",
+      "domain": "communication",
+      "cost": 1,
+      "restore": 3,
+      "times_per_week": 5,
+      "helpfulness": 5
+    },
+    {
+      "name": "Quiet room breaks",
+      "domain": "sensory",
+      "cost": 0,
+      "restore": 5,
+      "times_per_week": 3,
+      "helpfulness": 4
+    },
+    {
+      "name": "Body-doubling sessions",
+      "domain": "focus",
+      "cost": 3,
+      "restore": 2,
+      "times_per_week": 2,
+      "helpfulness": 3
+    },
+    {
+      "name": "Sunday rest block",
+      "domain": "rest",
+      "cost": 0,
+      "restore": 6,
+      "times_per_week": 1,
+      "helpfulness": 5
+    },
+    {
+      "name": "Check-in with a trusted person",
+      "domain": "people",
+      "cost": 2,
+      "restore": 4,
+      "times_per_week": 2,
+      "helpfulness": 4
+    }
+  ]
+}
